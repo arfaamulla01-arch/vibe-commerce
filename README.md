@@ -57,7 +57,7 @@ Backend: Node.js, Express.js, SQLite3, CORS
 
 ## Demo Video
 
-Link will be added after recording
+https://www.loom.com/share/dc10ae14c4c2486892b8d7105df50b5f
 
 ## Developer
 
